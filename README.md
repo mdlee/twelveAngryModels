@@ -1,3 +1,5 @@
+![Playing to a small audience](figures/playingSmallAudience.png)
+
 # Twelve Angry Models
 
 Public teaching materials for *Twelve Angry Models*.
