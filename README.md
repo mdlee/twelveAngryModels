@@ -1,4 +1,4 @@
-![Playing to a small audience](figures/playingSmallAudience.png)
+![Playing to a small audience](playingSmallAudience.png)
 
 # Twelve Angry Models
 
